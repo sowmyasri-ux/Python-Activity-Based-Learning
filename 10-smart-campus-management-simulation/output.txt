@@ -1,0 +1,131 @@
+==============================================================
+  COMPREHENSIVE SMART CAMPUS MANAGEMENT SIMULATION
+==============================================================
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice:   Roll no:   Name   :   Department:   Added A1 (Ananya, CSE).
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice:   Roll no:   Name   :   Department:   Added A2 (Bharat, ECE).
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice:   Roll no:   REJECTED: roll A1 already exists.
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice:   Roll no:   Classes attended:   Classes held     :   A1 attendance = 90.0% -> ELIGIBLE
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice:   Roll no:   Classes attended:   Classes held     :   A2 attendance = 65.0% -> NOT ELIGIBLE (<75%)
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice:   Roll no:   Marks in 4 subjects (space separated):   A1 marks=[85, 78, 90, 82] avg=83.75 grade=FIRST
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice:   Roll no:   Marks in 4 subjects (space separated):   A2 marks=[55, 48, 62, 70] avg=58.75 grade=THIRD
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice:   Roll no:   Events:
+    1. TechFest       fee Rs 200
+    2. CulturalNight  fee Rs 150
+    3. SportsMeet     fee Rs 100
+  Choice:   Registered A1 for TechFest (Rs 200).
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice:   Roll no:   Events:
+    1. TechFest       fee Rs 200
+    2. CulturalNight  fee Rs 150
+    3. SportsMeet     fee Rs 100
+  Choice:   Registered A2 for CulturalNight (Rs 150).
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice:   Roll no:   Events:
+    1. TechFest       fee Rs 200
+    2. CulturalNight  fee Rs 150
+    3. SportsMeet     fee Rs 100
+  Choice:   REJECTED: already registered for TechFest.
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice:   Route name:   Passenger demand:   Bus capacity     :   Buses available  :   R1: served=160  unserved=20  (buses 4 x capacity 40)
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice:   Route name:   Passenger demand:   Bus capacity     :   Buses available  :   R2: served=60  unserved=0  (buses 2 x capacity 30)
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice: 
+==============================================================
+  CAMPUS SUMMARY REPORT
+==============================================================
+  Students on roll : 2
+     A1     Ananya       CSE
+     A2     Bharat       ECE
+  Attendance records: 2
+     A1     18/20 = 90.0%
+     A2     13/20 = 65.0%
+  Marks records: 2
+     A1     [85, 78, 90, 82] avg=83.75
+     A2     [55, 48, 62, 70] avg=58.75
+  Event registrations: 2  ->  revenue Rs 350
+     route R1     demand=180 served=160 unserved=20
+     route R2     demand=60 served=60 unserved=0
+  Total unserved passengers: 20
+  Buses allocated: 6 of 6
+==============================================================
+
+  SMART CAMPUS MENU
+  1. Add student        2. Record attendance
+  3. Record marks       4. Event registration
+  5. Transport alloc.   6. Summary report
+  0. Exit
+  Enter choice:   Session ended. Goodbye!
